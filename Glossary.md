@@ -4,13 +4,13 @@ BUI : [Buildup Index](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi) "The
 
 DC: [Drought Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi) "The Drought Code (DC) is a numeric rating of the average moisture content of deep, compact organic layers. This code is a useful indicator of seasonal drought effects on forest fuels and the amount of smoldering in deep duff layers and large logs."
 
-DMC:
+DMC: [Duff Moisture Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi)"The Duff Moisture Code (DMC) is a numeric rating of the average moisture content of loosely compacted organic layers of moderate depth. This code gives an indication of fuel consumption in moderate duff layers and medium-size woody material."
 
 CFFDRS: [Canadian Forest Fire Danger Rating System (CFFDRS)](https://cwfis.cfs.nrcan.gc.ca/background/summary/fdr)
 
 EMBC: [Emergency Management British Columbia](https://www2.gov.bc.ca/gov/content/safety/emergency-preparedness-response-recovery/emergency-management-bc)
 
-EMTC:
+EMTC:Emergency Management Technology Cluster. This is a government initiative being driven by Ministry of Jobs, Trades and Technology to create a cluster of government, academic and technology partners to work on Emergency Management problems. Wildfire Predictive Services has been identified as one component of this cluster.
 
 FBAN: fire behaviour analyst
 
