@@ -28,8 +28,6 @@ FWN: Fire Weather Network
 
 HFI : Head Fire Intensity
 
-ISI: ß
-
 PSU: predictive services unit
 PS: predictive services
 
