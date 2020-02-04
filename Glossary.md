@@ -30,6 +30,8 @@ FWN: Fire Weather Network
 
 GEM Global : [Global Environmental Multiscale model](https://collaboration.cmc.ec.gc.ca/science/rpn/gef_html_public/INTRODUCTION/gem_intro.html) "An integrated forecasting and data assimilation system has been developed with a view to meeting all of the current and foreseeable operational weather-forecasting needs of Canada for the coming years. The model's name GEM stands for Global Environmental Multiscale model."
 
+GFS : [Global Forecast System](https://www.emc.ncep.noaa.gov/index.php?branch=GFS): "The Global Forecast System (GFS) is a global numerical weather prediction system containing a global computer model and variational analysis run by the United States' National Weather Service (NWS)." (https://en.wikipedia.org/wiki/Global_Forecast_System)
+
 HFI : Head Fire Intensity
 
 PSU: predictive services unit
