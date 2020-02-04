@@ -45,3 +45,5 @@ VRI: Vegatation Resource Inventory
 Wx: Weather
 
 ISI: Initial Spread Index
+
+MC: Moisture Content
