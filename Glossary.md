@@ -28,6 +28,8 @@ FWI: [Canadian Forest Fire Weather Index](https://cwfis.cfs.nrcan.gc.ca/backgrou
 
 FWN: Fire Weather Network
 
+GEM Global : [Global Environmental Multiscale model](https://collaboration.cmc.ec.gc.ca/science/rpn/gef_html_public/INTRODUCTION/gem_intro.html) An integrated forecasting and data assimilation system has been developed with a view to meeting all of the current and foreseeable operational weather-forecasting needs of Canada for the coming years. The model's name GEM stands for Global Environmental Multiscale model.
+
 HFI : Head Fire Intensity
 
 PSU: predictive services unit
