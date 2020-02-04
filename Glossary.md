@@ -36,6 +36,6 @@ PS: predictive services
 
 PWCC: [Provincial Wildfire Coordination Centre](https://www2.gov.bc.ca/gov/content/safety/wildfire-status/about-bcws/wildfire-response/fire-centres#pwcc)
 
-PWCC Wx:
-
 VRI: Vegatation Resource Inventory
+
+Wx: Weather
