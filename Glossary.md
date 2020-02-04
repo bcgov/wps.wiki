@@ -41,3 +41,5 @@ PWCC: [Provincial Wildfire Coordination Centre](https://www2.gov.bc.ca/gov/conte
 VRI: Vegatation Resource Inventory
 
 Wx: Weather
+
+ISI: Initial Spread Index
