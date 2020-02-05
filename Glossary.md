@@ -10,6 +10,8 @@ DMC: [Duff Moisture Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi)"
 
 CFFDRS: [Canadian Forest Fire Danger Rating System (CFFDRS)](https://cwfis.cfs.nrcan.gc.ca/background/summary/fdr)
 
+DSR: [Daily Severity Rating](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi)
+
 EMBC: [Emergency Management British Columbia](https://www2.gov.bc.ca/gov/content/safety/emergency-preparedness-response-recovery/emergency-management-bc)
 
 EMTC:Emergency Management Technology Cluster. This is a government initiative being driven by Ministry of Jobs, Trades and Technology to create a cluster of government, academic and technology partners to work on Emergency Management problems. Wildfire Predictive Services has been identified as one component of this cluster.
