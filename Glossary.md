@@ -47,3 +47,5 @@ Wx: Weather
 ISI: Initial Spread Index
 
 MC: Moisture Content
+
+ROS : Rate of Spread. The rate of spread is in chains per hour (ch/h) and is defined as the speed with which the fire is moving away from the site of origin. Wind, moisture, and slope drive the fire. The flaming zone, or fire head, moves away from the origin quickly with great intensity.
