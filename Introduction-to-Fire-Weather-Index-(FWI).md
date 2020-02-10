@@ -208,10 +208,12 @@ Individual BUI & ISI values indicate relative importance of fuel consumption rat
 - e.g., BUI = 200, ISI = 5     ====> FWI = 24
 - e.g., BUI = 24, ISI = 18     ====> FWI = 24
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQEIs2d5xz6vpudfsD54Vr9aQj-v3GoIl5kVyFGppfnCWfhC6ft)
+
 Fire behaviour varies dramatically in different fuel types at same FWI.  
 FWI system only considers influences of weather on fire potential. FWI is best related to fire potential in mature jack pine & lodgepole pine forests.  
 Day-to-day decrease in FWI due to rainfall and/or lack of wind (ISI).  
 Shape of FWI graph more closely matches shape of ISI graph than of BUI graph.
 
 **Byram's fire intensity equation:** I = Hwr  
-where I &equiv; FWI (fire intensity), H &equiv; heat yield of fuel, w &equiv; BUI, r &equiv; ISI
+where I &equiv; FWI (fire intensity), H &equiv; heat yield of fuel (constant value), w &equiv; BUI, r &equiv; ISI
