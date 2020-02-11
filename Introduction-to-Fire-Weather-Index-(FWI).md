@@ -1,12 +1,12 @@
 *Notes from Understanding the Fire Weather Index(FWI) System course*
 
 ### Contents
-* [Fine Fuel Moisture Code (FFMC)](#Fine-Fuel-Moisture-Code-(FFMC))
-* [Duff Moisture Code (DMC)](#)
-* [Drought Code (DC)](#)
-* [Initial Spread Index (ISI)](#)
-* [Buildup Index (BUI)](#)
-* [Fire Weather Index (FWI)](#)
+* [Fine Fuel Moisture Code (FFMC)](#fine-fuel-moisture-code-ffmc)
+* [Duff Moisture Code (DMC)](#duff-moisture-code-dmc)
+* [Drought Code (DC)](#drought-code-dc)
+* [Initial Spread Index (ISI)](#initial-spread-index-isi)
+* [Buildup Index (BUI)](#buildup-index-bui)
+* [Fire Weather Index (FWI)](#fire-weather-index-fwi)
 
 FWI answers:
 - what is the likelihood of a fire starting
