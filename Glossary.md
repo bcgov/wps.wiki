@@ -4,7 +4,7 @@ BUI : [Buildup Index](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi) "The
 
 CIFFC: [Canadian Interagency Forest Fire Centre](https://www.ciffc.ca/)
 
-DC: [Drought Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi) "The Drought Code (DC) is a numeric rating of the average moisture content of deep, compact organic layers. This code is a useful indicator of seasonal drought effects on forest fuels and the amount of smoldering in deep duff layers and large logs."
+DC: [Drought Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi) "The Drought Code (DC) is a numeric rating of the average moisture content of deep, compact organic layers. This code is a useful indicator of seasonal drought effects on forest fuels and the amount of smouldering in deep duff layers and large logs."
 
 DMC: [Duff Moisture Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi)"The Duff Moisture Code (DMC) is a numeric rating of the average moisture content of loosely compacted organic layers of moderate depth. This code gives an indication of fuel consumption in moderate duff layers and medium-size woody material."
 
@@ -18,7 +18,7 @@ EMTC:Emergency Management Technology Cluster. This is a government initiative be
 
 FBAN: fire behaviour analyst
 
-FBP: [Canadian Forets Fire Behaviour Prediction (FBP) System](https://cwfis.cfs.nrcan.gc.ca/background/summary/fbp)
+FBP: [Canadian Forests Fire Behaviour Prediction (FBP) System](https://cwfis.cfs.nrcan.gc.ca/background/summary/fbp)
 
 FDI: Fire Danger Index
 
@@ -50,10 +50,33 @@ PWCC: [Provincial Wildfire Coordination Centre](https://www2.gov.bc.ca/gov/conte
 
 ROS : Rate of Spread. The rate of spread is in chains per hour (ch/h) and is defined as the speed with which the fire is moving away from the site of origin. Wind, moisture, and slope drive the fire. The flaming zone, or fire head, moves away from the origin quickly with great intensity.
 
-VRI: Vegatation Resource Inventory
+VRI: Vegetation Resource Inventory
 
 Wx: Weather
 
+Fire centres:
+
+CaFC: Cariboo Fire Centre
+CoFC: Coastal Fire Centre
+KFC: Kamloops Fire Centre
+NWFC: Northwest Fire Centre
+PGFC: Prince George Fire Centre
+SEFC: Southeast Fire Centre
+
+
+
+
+
+
+
+
+PWCC Provincial Wildfire Coordination Centre 
+PWCO Provincial Wildfire Coordination Officer 
+
+RWCC Regional Wildfire Coordination Centre 
+RWCO Regional Wildfire Coordination Officer 
+
+SWO Senior Wildfire Officer
 
 
 
