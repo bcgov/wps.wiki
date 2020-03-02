@@ -57,23 +57,23 @@ Wx: Weather
 Fire centres:
 
 CaFC: Cariboo Fire Centre
+
 CoFC: Coastal Fire Centre
+
 KFC: Kamloops Fire Centre
+
 NWFC: Northwest Fire Centre
+
 PGFC: Prince George Fire Centre
+
 SEFC: Southeast Fire Centre
 
-
-
-
-
-
-
-
 PWCC Provincial Wildfire Coordination Centre 
+
 PWCO Provincial Wildfire Coordination Officer 
 
 RWCC Regional Wildfire Coordination Centre 
+
 RWCO Regional Wildfire Coordination Officer 
 
 SWO Senior Wildfire Officer
