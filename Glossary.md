@@ -36,18 +36,24 @@ GFS : [Global Forecast System](https://www.emc.ncep.noaa.gov/index.php?branch=GF
 
 HFI : Head Fire Intensity
 
+IMT: Incident Management Team - group that responds to emergency.
+
+ISI: Initial Spread Index
+
+MC: Moisture Content
+
 PSU: predictive services unit
 
 PS: predictive services
 
 PWCC: [Provincial Wildfire Coordination Centre](https://www2.gov.bc.ca/gov/content/safety/wildfire-status/about-bcws/wildfire-response/fire-centres#pwcc)
 
+ROS : Rate of Spread. The rate of spread is in chains per hour (ch/h) and is defined as the speed with which the fire is moving away from the site of origin. Wind, moisture, and slope drive the fire. The flaming zone, or fire head, moves away from the origin quickly with great intensity.
+
 VRI: Vegatation Resource Inventory
 
 Wx: Weather
 
-ISI: Initial Spread Index
 
-MC: Moisture Content
 
-ROS : Rate of Spread. The rate of spread is in chains per hour (ch/h) and is defined as the speed with which the fire is moving away from the site of origin. Wind, moisture, and slope drive the fire. The flaming zone, or fire head, moves away from the origin quickly with great intensity.
+
