@@ -48,13 +48,21 @@ PS: predictive services
 
 PWCC: [Provincial Wildfire Coordination Centre](https://www2.gov.bc.ca/gov/content/safety/wildfire-status/about-bcws/wildfire-response/fire-centres#pwcc)
 
+PWCO: Provincial Wildfire Coordination Officer 
+
 ROS : Rate of Spread. The rate of spread is in chains per hour (ch/h) and is defined as the speed with which the fire is moving away from the site of origin. Wind, moisture, and slope drive the fire. The flaming zone, or fire head, moves away from the origin quickly with great intensity.
+
+RWCC : Regional Wildfire Coordination Centre 
+
+RWCO : Regional Wildfire Coordination Officer 
+
+SWO : Senior Wildfire Officer
 
 VRI: Vegetation Resource Inventory
 
 Wx: Weather
 
-Fire centres:
+**Fire centres:**
 
 CaFC: Cariboo Fire Centre
 
@@ -68,15 +76,10 @@ PGFC: Prince George Fire Centre
 
 SEFC: Southeast Fire Centre
 
-PWCC Provincial Wildfire Coordination Centre 
 
-PWCO Provincial Wildfire Coordination Officer 
 
-RWCC Regional Wildfire Coordination Centre 
 
-RWCO Regional Wildfire Coordination Officer 
 
-SWO Senior Wildfire Officer
 
 
 
