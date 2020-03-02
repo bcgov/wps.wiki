@@ -34,7 +34,7 @@ GEM Global : [Global Environmental Multiscale model](https://collaboration.cmc.e
 
 GFS : [Global Forecast System](https://www.emc.ncep.noaa.gov/index.php?branch=GFS): "The Global Forecast System (GFS) is a global numerical weather prediction system containing a global computer model and variational analysis run by the United States' National Weather Service (NWS)." (https://en.wikipedia.org/wiki/Global_Forecast_System)
 
-HFI : Head Fire Intensity
+HFI : Head Fire Intensity. Head fire intensity is a numerical ranking of difficulty of control for specific fuel types. Flame length is a main visual manifestation.
 
 IMT: Incident Management Team - group that responds to emergency.
 
