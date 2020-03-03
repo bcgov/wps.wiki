@@ -42,6 +42,8 @@ ISI: Initial Spread Index
 
 MC: Moisture Content
 
+PFFRC: Provincial Forest Fire Reporting Centre 
+
 PSU: predictive services unit
 
 PS: predictive services
