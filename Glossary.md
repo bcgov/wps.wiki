@@ -58,6 +58,8 @@ RWCC : Regional Wildfire Coordination Centre
 
 RWCO : Regional Wildfire Coordination Officer 
 
+RS : Remote Sensing
+
 SFMS : The spatial fire management system (sFMS) is a geographic information system based fire management information system that implements two core subsystems of the CFFDRS, along with other models and systems. 
 
 SWO : Senior Wildfire Officer
