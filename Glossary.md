@@ -6,11 +6,17 @@ BUI : [Buildup Index](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi) "The
 
 CIFFC: [Canadian Interagency Forest Fire Centre](https://www.ciffc.ca/)
 
+CFFDRS: [Canadian Forest Fire Danger Rating System (CFFDRS)](https://cwfis.cfs.nrcan.gc.ca/background/summary/fdr)
+
 DC: [Drought Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi) "The Drought Code (DC) is a numeric rating of the average moisture content of deep, compact organic layers. This code is a useful indicator of seasonal drought effects on forest fuels and the amount of smouldering in deep duff layers and large logs."
+
+DCM: Digital Canopy Model
+
+DEM: Digital Elevation Model
 
 DMC: [Duff Moisture Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi)"The Duff Moisture Code (DMC) is a numeric rating of the average moisture content of loosely compacted organic layers of moderate depth. This code gives an indication of fuel consumption in moderate duff layers and medium-size woody material."
 
-CFFDRS: [Canadian Forest Fire Danger Rating System (CFFDRS)](https://cwfis.cfs.nrcan.gc.ca/background/summary/fdr)
+DSM: Digital Surface Model
 
 DSR: [Daily Severity Rating](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi)
 
