@@ -1,3 +1,5 @@
+AI: Artificial Intelligence
+
 BCWS: British Columbia Wildfire Service
 
 BUI : [Buildup Index](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi) "The Buildup Index (BUI) is a numeric rating of the total amount of fuel available for combustion. It combines the DMC and the DC."
