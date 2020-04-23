@@ -18,7 +18,7 @@ EMBC: [Emergency Management British Columbia](https://www2.gov.bc.ca/gov/content
 
 EMTC:Emergency Management Technology Cluster. This is a government initiative being driven by Ministry of Jobs, Trades and Technology to create a cluster of government, academic and technology partners to work on Emergency Management problems. Wildfire Predictive Services has been identified as one component of this cluster.
 
-FBAN: fire behaviour analyst
+FBAN: Fire Behaviour Analyst
 
 FBP: [Canadian Forests Fire Behaviour Prediction (FBP) System](https://cwfis.cfs.nrcan.gc.ca/background/summary/fbp)
 
@@ -26,17 +26,17 @@ FDI: Fire Danger Index
 
 FFMC: [Fine Fuel Moisture Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi)
 
-FTL: fuel type layer
+FTL: Fuel Type Layer
 
 FWI: [Canadian Forest Fire Weather Index](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi)
 
 FWN: Fire Weather Network
 
-GEM Global : [Global Environmental Multiscale model](https://collaboration.cmc.ec.gc.ca/science/rpn/gef_html_public/INTRODUCTION/gem_intro.html) "An integrated forecasting and data assimilation system has been developed with a view to meeting all of the current and foreseeable operational weather-forecasting needs of Canada for the coming years. The model's name GEM stands for Global Environmental Multiscale model."
+GEM Global: [Global Environmental Multiscale model](https://collaboration.cmc.ec.gc.ca/science/rpn/gef_html_public/INTRODUCTION/gem_intro.html) "An integrated forecasting and data assimilation system has been developed with a view to meeting all of the current and foreseeable operational weather-forecasting needs of Canada for the coming years. The model's name GEM stands for Global Environmental Multiscale model."
 
-GFS : [Global Forecast System](https://www.emc.ncep.noaa.gov/index.php?branch=GFS): "The Global Forecast System (GFS) is a global numerical weather prediction system containing a global computer model and variational analysis run by the United States' National Weather Service (NWS)." (https://en.wikipedia.org/wiki/Global_Forecast_System)
+GFS: [Global Forecast System](https://www.emc.ncep.noaa.gov/index.php?branch=GFS): "The Global Forecast System (GFS) is a global numerical weather prediction system containing a global computer model and variational analysis run by the United States' National Weather Service (NWS)." (https://en.wikipedia.org/wiki/Global_Forecast_System)
 
-HFI : Head Fire Intensity. Head fire intensity is a numerical ranking of difficulty of control for specific fuel types. Flame length is a main visual manifestation.
+HFI: Head Fire Intensity: a numerical ranking of difficulty of control for specific fuel types. Flame length is a main visual manifestation.
 
 IMT: Incident Management Team - group that responds to emergency.
 
@@ -46,27 +46,29 @@ MC: Moisture Content
 
 ML: Machine Learning
 
+PFC: Pacific Forestry Centre, Canadian Forest Service, Natural Resources Canada, Government of Canada
+
 PFFRC: Provincial Forest Fire Reporting Centre 
 
-PSU: predictive services unit
+PS: Predictive Services
 
-PS: predictive services
+PSU: Predictive Services Unit, BC Wildfire Service, FLNRO, Province of British Columbia
 
 PWCC: [Provincial Wildfire Coordination Centre](https://www2.gov.bc.ca/gov/content/safety/wildfire-status/about-bcws/wildfire-response/fire-centres#pwcc)
 
 PWCO: Provincial Wildfire Coordination Officer 
 
-ROS : Rate of Spread. The rate of spread is in chains per hour (ch/h) and is defined as the speed with which the fire is moving away from the site of origin. Wind, moisture, and slope drive the fire. The flaming zone, or fire head, moves away from the origin quickly with great intensity.
+ROS: Rate of Spread. The rate of spread is in chains per hour (ch/h) and is defined as the speed with which the fire is moving away from the site of origin. Wind, moisture, and slope drive the fire. The flaming zone, or fire head, moves away from the origin quickly with great intensity.
 
-RWCC : Regional Wildfire Coordination Centre 
+RS: Remote Sensing
 
-RWCO : Regional Wildfire Coordination Officer 
+RWCC: Regional Wildfire Coordination Centre 
 
-RS : Remote Sensing
+RWCO: Regional Wildfire Coordination Officer 
 
-SFMS : The spatial fire management system (sFMS) is a geographic information system based fire management information system that implements two core subsystems of the CFFDRS, along with other models and systems. 
+SFMS: The spatial fire management system (sFMS) is a geographic information system based fire management information system that implements two core subsystems of the CFFDRS, along with other models and systems. 
 
-SWO : Senior Wildfire Officer
+SWO: Senior Wildfire Officer
 
 VRI: Vegetation Resource Inventory
 
@@ -85,11 +87,3 @@ NWFC: Northwest Fire Centre
 PGFC: Prince George Fire Centre
 
 SEFC: Southeast Fire Centre
-
-
-
-
-
-
-
-
