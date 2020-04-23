@@ -8,6 +8,8 @@ CIFFC: [Canadian Interagency Forest Fire Centre](https://www.ciffc.ca/)
 
 CFFDRS: [Canadian Forest Fire Danger Rating System (CFFDRS)](https://cwfis.cfs.nrcan.gc.ca/background/summary/fdr)
 
+CNFDB: [Canadian National Fire Database](https://cwfis.cfs.nrcan.gc.ca/ha/nfdb)
+
 CWFIS: [Canadian Wildland Fire Information System](https://cwfis.cfs.nrcan.gc.ca/home) 
 
 DC: [Drought Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi) "The Drought Code (DC) is a numeric rating of the average moisture content of deep, compact organic layers. This code is a useful indicator of seasonal drought effects on forest fuels and the amount of smouldering in deep duff layers and large logs."
