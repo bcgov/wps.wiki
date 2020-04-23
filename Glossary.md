@@ -14,7 +14,7 @@ DCM: Digital Canopy Model
 
 DEM: Digital Elevation Model
 
-DMC: [Duff Moisture Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi)"The Duff Moisture Code (DMC) is a numeric rating of the average moisture content of loosely compacted organic layers of moderate depth. This code gives an indication of fuel consumption in moderate duff layers and medium-size woody material."
+DMC: [Duff Moisture Code](https://cwfis.cfs.nrcan.gc.ca/background/summary/fwi) "The Duff Moisture Code (DMC) is a numeric rating of the average moisture content of loosely compacted organic layers of moderate depth. This code gives an indication of fuel consumption in moderate duff layers and medium-size woody material."
 
 DSM: Digital Surface Model
 
