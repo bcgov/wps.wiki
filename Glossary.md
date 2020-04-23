@@ -56,6 +56,8 @@ MC: Moisture Content
 
 ML: Machine Learning
 
+NFI: [Canadian National Forest Inventory](https://nfi.nfis.org/en/) 
+
 PFC: Pacific Forestry Centre, Canadian Forest Service, Natural Resources Canada, Government of Canada
 
 PFFRC: Provincial Forest Fire Reporting Centre 
