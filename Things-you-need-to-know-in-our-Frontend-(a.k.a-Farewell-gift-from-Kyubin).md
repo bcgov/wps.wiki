@@ -10,27 +10,50 @@ Start learning all about TypeScript [here](https://microsoft.github.io/TypeScrip
 
 Not familiar with Redux? check out their official website [here](https://redux.js.org/tutorials/essentials/part-1-overview-concepts).
 
-### Redux Toolkit
-Redux Toolkit is suggested as best practice, simplifies most Redux tasks, prevents common mistakes, and makes it easier to write Redux applications. This is the core library that we use in our application to handle all the Redux stuff. In fact, our code structure was based on [this](https://github.com/reduxjs/redux-toolkit/blob/e85eb17b39a2118d859f7b7746e0f3fee523e089/docs/tutorials/advanced-tutorial.md) tutorial.
+#### Redux Toolkit
+Redux Toolkit is suggested as best practice, simplifies most Redux tasks, prevents common mistakes, and makes it easier to write Redux applications. This is the core library that we use in our application to basically handle all the Redux stuff such as creating reducers, actions, and selectors using their [createSlice](https://redux-toolkit.js.org/api/createSlice) API. Please note that our code structure is based on their [advanced](https://github.com/reduxjs/redux-toolkit/blob/e85eb17b39a2118d859f7b7746e0f3fee523e089/docs/tutorials/advanced-tutorial.md) tutorial.
 
 ## React Router
-Recommend to read their documentation starting from [here](https://reactrouter.com/web/guides/quick-start).
+>React Router is the standard routing library for React. It has a simple API with powerful features like lazy code loading, dynamic route matching, and location transition handling built right in.
 
-### Code Splitting (Future work)
+To learn more about the usage of this library including their declarative component API, check out their documentation [here](https://reactrouter.com/web/guides/quick-start).
+
+#### Detecting Location Change
+
+
+#### Code Splitting (Future work)
 
 
 ## Authentication with Keycloak
-### Fetching keycloak-js
+#### Fetching keycloak-js
 
 ## Material UI
-### Working with props and theme
-### Styled components from Material UI
+We are using [Material-UI](https://material-ui.com/) as building blocks when implementing components. So whenever you create a new component, check out their built-in components to start with.
+
+#### Hook API for styling
+We are using their styling hook API called [makeStyles](https://material-ui.com/styles/basics/#hook-api) to style our components. It has many benefits including theme nesting and dynamic styles based on props. 
+
+The following code snippet demonstrates the hook can grab a theme color that's been initialized in `web/src/app/App.tsx` and set properties based on props passed on to the hook in the component.
+```
+// web/src/components/ErrorMessage.tsx
+const useStyles = makeStyles(theme => ({
+  root: {
+    color: theme.palette.error.main,
+    marginTop: (props: Props) => props.marginTop,
+    marginBottom: (props: Props) => props.marginBottom
+  }
+}))
+```
+
+#### Nesting selectors
+Use [this](https://material-ui.com/styles/basics/#nesting-selectors) trick if you need to modify certain properties in Material-UI components. Use this file as a reference as well `web/src/features/fireWeather/components/WxDataForm.tsx`.
+
 
 ## Storybook
 
 ## Tests
-### Cypress & Coverage
-### Jest
+#### Cypress & Coverage
+#### Jest
 
 ## Graph Plotly.js
 
