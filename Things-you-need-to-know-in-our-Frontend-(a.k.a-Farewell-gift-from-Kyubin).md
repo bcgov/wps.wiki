@@ -66,7 +66,8 @@ Use [this](https://material-ui.com/styles/basics/#nesting-selectors) trick if yo
 
 
 ## Storybook
-*Storybook is an open source tool for developing UI components in **isolation** for React, Vue, Angular, and more. It makes building stunning UIs organized and efficient.*
+*Storybook is an open-source tool for developing UI components in **isolation** for React, Vue, Angular, and more. It makes building stunning UIs organized and efficient.*
+
 You will find this tool very helpful when implementing components because it lets you focus on components that you are building and nothing else. You can control the state of the component and display them however you want. Find out how powerful this tool is by running `npm run storybook` under `/web`.
 
 ## Tests
@@ -79,4 +80,4 @@ The current coverage is based on solely Cypress tests. While we have a pretty go
 Initially, we started with d3.js for our graph library, however, we found that it has a steep learning curve and required someone with the knowledge to keep maintaining it. So we decided to switch to [Plotly](https://plotly.com/javascript/) which is built on top of d3.js and easy to work with (relatively). While it provides great functionalities and convenience, there is a trade-off. Due to the nature of our graphs displaying lots of stuff and my belief on their React components not being optimized properly (maybe they are trying their best who knows), it slows down the browser when rendering these graphs. We can perhaps mitigate this issue by displaying only a handful of graphs initially and hide the rest and then let users open what they want to see.
 
 ## Map with Openlayers
-We have a couple of React components that are built with OpenLayers library (check out `web/src/features/map/VectorLayer.tsx` as an example). These components are based on [this](https://github.com/mbrown3321/openlayers-react-map) lovely Github repository. Get familiar with [useContext](https://reactjs.org/docs/hooks-reference.html#usecontext) hook before jumping into implementing new OpenLayers component.
+We have a couple of React components that are built with OpenLayers library (check out `web/src/features/map/VectorLayer.tsx` as an example). These components are based on [this](https://github.com/mbrown3321/openlayers-react-map) lovely Github repository. Get familiar with [useContext](https://reactjs.org/docs/hooks-reference.html#usecontext) hook before jumping into implementing a new OpenLayers component.
