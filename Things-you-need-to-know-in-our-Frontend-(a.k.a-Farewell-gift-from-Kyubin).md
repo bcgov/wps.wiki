@@ -33,7 +33,7 @@ We are using React Router's `useLocation` hook to detect URL query changes (ex. 
 #### Code Splitting (Future work)
 *Instead of downloading the entire app before users can use it, code splitting allows you to split your code into small chunks which you can then load on demand, which would reduce the initial load time.*
 
-Seeing having more individual products reside in one application, I think Code splitting should be introduced in the near future. It's actually pretty easy to achieve this since the project was bootstrapped with Create-React-App. Learn how to implement route-based code splitting using this [link](https://reactjs.org/docs/code-splitting.html#route-based-code-splitting).
+Seeing having more individual products reside in one application, I think Code splitting should be introduced in the near future. It's actually pretty easy to achieve this since the project was bootstrapped with Create-React-App. Learn how to implement route-based code splitting with this [link](https://reactjs.org/docs/code-splitting.html#route-based-code-splitting).
 
 ## Authentication with Keycloak
 We are using keycloak-js to handle authentication through RedHat Single Sign-On. Check out `web/src/features/auth/slices/authenticationSlice.ts` to see how the authentication flow works in our application.
