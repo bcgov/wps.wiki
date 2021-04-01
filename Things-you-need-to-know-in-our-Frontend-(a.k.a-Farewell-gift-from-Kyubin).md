@@ -5,6 +5,8 @@ I recommend watching [this](https://www.youtube.com/watch?v=9xhKH43llhU&list=PLN
 
 Feeling lazy? start with [useState](https://reactjs.org/docs/hooks-state.html) & [useEffect](https://reactjs.org/docs/hooks-effect.html) since these hooks are like bread and butter in our functional components.
 
+Feeling lonely? there is a chat community called [Reactiflux](https://www.reactiflux.com/). Join them and be part of the community!
+
 ## TypeScript
 *TypeScript has many benefits over vanilla JavaScript such as optional static typing, early spotted bugs, predictability, readability, rich IDE support, fast refactoring, and so on and so forth. Long live and prosper TypeScript! 🖖*
 
