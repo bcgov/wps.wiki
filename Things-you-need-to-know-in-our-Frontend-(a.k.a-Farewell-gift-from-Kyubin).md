@@ -79,6 +79,8 @@ The current coverage is based on solely Cypress tests. While we have pretty good
 ## Graph with Plotly.js
 Initially, we started with d3.js for our graph library, however, we found that it has a steep learning curve and required someone with the knowledge to keep maintaining it. So we decided to switch to [Plotly](https://plotly.com/javascript/) which is built on top of d3.js and easy to work with (relatively). While it provides great functionalities and convenience, there is a trade-off. Due to the nature of our graphs displaying lots of stuff and my belief on their React components not being optimized properly (maybe they are trying their best who knows), it slows down the browser when rendering these graphs. We can perhaps mitigate this issue by displaying only a handful of graphs initially and hide the rest and then let users open what they want to see.
 
+Side note: I created a small [example](https://github.com/Kyubinhan/react-with-d3) on how you can use React with d3.js properly. Use this as a reference if you ever need to go back to d3.
+
 #### Scatter traces
 We display our graphs with Plotly's scatter traces. Use [this](https://plotly.com/javascript/reference/#scatter) documentation as a reference when you need to know more about all the `<Plot />` component API.
 
