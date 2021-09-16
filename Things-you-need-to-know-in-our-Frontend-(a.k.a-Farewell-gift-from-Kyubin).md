@@ -46,7 +46,7 @@ Need to update the type definition? Install the particular version of the packag
 We are fetching the keycloak-js with a script tag in `web/public/index.html`. The script is coming from SSO hosted in our OpenShift platform where it uses a specific version of Keycloak, which is why we can't just install the package as a dependency in our project.
 
 ## Material UI
-We are using [Material-UI](https://material-ui.com/) as building blocks when implementing components. So whenever you create a new component, check out their built-in components to start with.
+We are using [Material-UI](https://material-ui.com/) React library for component building blocks, which attempts to implement the technology agnostic, and similarly named [MaterialUI](https://material.io). So whenever you create a new component, check out their built-in components to start with.
 
 #### Hook API for styling
 We are using their styling hook api called [makeStyles](https://material-ui.com/styles/basics/#hook-api) to style our components. It has many benefits including theme nesting and dynamic styles based on props. 
