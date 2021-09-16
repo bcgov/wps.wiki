@@ -46,7 +46,7 @@ Need to update the type definition? Install the particular version of the packag
 We are fetching the keycloak-js with a script tag in `web/public/index.html`. The script is coming from SSO hosted in our OpenShift platform where it uses a specific version of Keycloak, which is why we can't just install the package as a dependency in our project.
 
 ## Material UI
-We are using [Material-UI](https://material-ui.com/) React library for component building blocks, which attempts to implement the technology agnostic, and similarly named [MaterialUI](https://material.io). So whenever you create a new component, check out their built-in components to start with.
+We are using [Material-UI](https://material-ui.com/) React library for component building blocks, which attempts to implement the technology agnostic, and similarly named [Material Design](https://material.io). So whenever you create a new component, check out their built-in components to start with.
 
 #### Hook API for styling
 We are using their styling hook api called [makeStyles](https://material-ui.com/styles/basics/#hook-api) to style our components. It has many benefits including theme nesting and dynamic styles based on props. 
@@ -65,12 +65,6 @@ const useStyles = makeStyles(theme => ({
 
 #### Nesting selectors
 Use [this](https://material-ui.com/styles/basics/#nesting-selectors) trick if you need to modify certain properties in Material-UI components. Use this file as a reference `web/src/features/fireWeather/components/WxDataForm.tsx`.
-
-
-## Storybook
-*Storybook is an open-source tool for developing UI components in **isolation** for React, Vue, Angular, and more. It makes building stunning UIs organized and efficient.*
-
-You will find this tool very helpful when implementing components because it lets you focus on components that you are building and nothing else. You can control the state of the component and display them however you want. Find out how powerful this tool is by running `npm run storybook` under `/web`.
 
 ## Tests
 We test functions using Jest and business logic using Cypress. At least that's the idea. They run on one of our Github actions everytime when you create a PR or push more commits. Check out `.github/workflows/integration.yml` to see what else is running in our Github actions.
