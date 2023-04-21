@@ -48,6 +48,8 @@ GFS: [Global Forecast System](https://www.emc.ncep.noaa.gov/index.php?branch=GFS
 
 HFI: Head Fire Intensity: a numerical ranking of difficulty of control for specific fuel types. Flame length is a main visual manifestation.
 
+ICS: Incident Command System
+
 IMT: Incident Management Team - group that responds to emergency.
 
 ISI: Initial Spread Index
